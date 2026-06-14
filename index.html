@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Event Budget Planner</title>
+  <title>Graduation Party Planner</title>
   <style>
     :root {
       font-family: Arial, sans-serif;
@@ -32,18 +32,19 @@
       top: 16px;
       right: 16px;
       padding: 8px 12px;
-      background: rgba(47, 109, 240, 0.08);
-      color: #1f3c72;
-      border: 1px solid rgba(47, 109, 240, 0.2);
+      background: rgba(201, 150, 44, 0.1);
+      color: #1a3068;
+      border: 1px solid rgba(201, 150, 44, 0.35);
       border-radius: 999px;
       font-size: 0.85rem;
       font-weight: 700;
-      box-shadow: 0 8px 20px rgba(47, 109, 240, 0.08);
+      box-shadow: 0 8px 20px rgba(201, 150, 44, 0.1);
     }
     h1 {
       margin: 0 0 10px;
       font-size: clamp(1.8rem, 2.5vw, 2.5rem);
       text-align: center;
+      color: #1a3068;
     }
     .subtitle {
       margin: 0 auto 26px;
@@ -70,7 +71,7 @@
       font-weight: 600;
     }
     .tab-button.active {
-      background: #2f6df0;
+      background: #1a3068;
       color: #fff;
       transform: translateY(-1px);
     }
@@ -93,7 +94,7 @@
       padding: 11px 18px;
       border: none;
       border-radius: 10px;
-      background: #2f6df0;
+      background: #1a3068;
       color: #fff;
       cursor: pointer;
       font-weight: 600;
@@ -109,7 +110,7 @@
       font-size: 1rem;
       font-weight: 700;
       margin-bottom: 14px;
-      color: #1f3c72;
+      color: #1a3068;
     }
     .quick-add-grid {
       display: grid;
@@ -134,8 +135,8 @@
       padding: 10px 12px;
       border: none;
       border-radius: 10px;
-      background: #f4f7ff;
-      color: #1f3c72;
+      background: #fdf6e4;
+      color: #1a3068;
       text-align: left;
       cursor: pointer;
       transition: background 0.2s ease;
@@ -145,7 +146,7 @@
       margin-bottom: 0;
     }
     .quick-add-item:hover {
-      background: #e8efff;
+      background: #f5e4b0;
     }
     table {
       width: 100%;
@@ -177,15 +178,15 @@
       box-sizing: border-box;
     }
     td input:focus {
-      outline: 2px solid #2f6df0;
+      outline: 2px solid #c9962c;
     }
     .subtotal-row td {
       border-bottom: none;
       font-weight: 700;
-      background: #eff4ff;
+      background: #fdf6e4;
     }
     .subtotal-row td:last-child {
-      color: #1f4071;
+      color: #1a3068;
     }
     .grand-total {
       margin-top: 26px;
@@ -194,14 +195,14 @@
       align-items: center;
       gap: 10px;
       padding: 20px 24px;
-      background: #eef5ff;
+      background: #fdf6e4;
       border-radius: 16px;
-      border: 1px solid #d8e4ff;
+      border: 1px solid #e4ce9e;
       font-size: 1rem;
     }
     .grand-total strong {
       font-size: 1.15rem;
-      color: #1f3c7b;
+      color: #1a3068;
     }
     .share-row {
       margin-top: 14px;
@@ -214,16 +215,16 @@
       padding: 12px 20px;
       border: none;
       border-radius: 12px;
-      background: #2f6df0;
+      background: #1a3068;
       color: white;
       cursor: pointer;
       font-weight: 700;
-      box-shadow: 0 10px 22px rgba(47, 109, 240, 0.18);
+      box-shadow: 0 10px 22px rgba(26, 48, 104, 0.18);
       transition: transform 0.2s ease, background 0.2s ease;
     }
     .share-row button:hover {
       transform: translateY(-1px);
-      background: #1f4dc4;
+      background: #0e1f4a;
     }
     .snapshot-banner {
       display: none;
@@ -292,9 +293,9 @@
 </head>
 <body>
   <div class="container">
-    <div class="corner-badge">⚡ by Sherry</div>
-    <h1>Event Budget Planner</h1>
-    <p class="subtitle">A quick collaborative budget planner for event organizers — add items, estimate costs, and get a live total while your team brainstorms.</p>
+    <div class="corner-badge">🎓 by Sherry</div>
+    <h1>Graduation Party Planner</h1>
+    <p class="subtitle">Plan your perfect graduation celebration — track costs and share with family.</p>
     <div class="tabs" role="tablist">
       <button class="tab-button active" data-tab="day1">Day 1</button>
       <button class="tab-button" data-tab="day2">Day 2</button>
@@ -314,34 +315,64 @@
         <div class="quick-add-title">Quick Add</div>
         <div class="quick-add-grid">
           <div class="quick-add-category">
-            <div class="category-name">Beverages</div>
-            <button type="button" class="quick-add-item" data-name="🥂 Champagne">🥂 Champagne</button>
-            <button type="button" class="quick-add-item" data-name="💧 Water">💧 Water</button>
-            <button type="button" class="quick-add-item" data-name="☕ Coffee & Tea">☕ Coffee & Tea</button>
-            <button type="button" class="quick-add-item" data-name="🧃 Juice">🧃 Juice</button>
-            <button type="button" class="quick-add-item" data-name="🥤 Soft Drinks">🥤 Soft Drinks</button>
+            <div class="category-name">🏛️ Venue</div>
+            <button type="button" class="quick-add-item" data-name="🏛️ Reception Hall">🏛️ Reception Hall</button>
+            <button type="button" class="quick-add-item" data-name="🏡 Backyard Setup">🏡 Backyard Setup</button>
+            <button type="button" class="quick-add-item" data-name="🎪 Party Tent">🎪 Party Tent</button>
+            <button type="button" class="quick-add-item" data-name="🪑 Tables & Chairs Rental">🪑 Tables & Chairs Rental</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Snacks</div>
-            <button type="button" class="quick-add-item" data-name="🍿 Popcorn">🍿 Popcorn</button>
-            <button type="button" class="quick-add-item" data-name="🍟 Chips">🍟 Chips</button>
-            <button type="button" class="quick-add-item" data-name="🧁 Brownies">🧁 Brownies</button>
-            <button type="button" class="quick-add-item" data-name="🍫 Chocolate">🍫 Chocolate</button>
-            <button type="button" class="quick-add-item" data-name="🍓 Fruit Cuts">🍓 Fruit Cuts</button>
-            <button type="button" class="quick-add-item" data-name="🍨 Ice Cream">🍨 Ice Cream</button>
-            <button type="button" class="quick-add-item" data-name="🍰 Dessert Platter">🍰 Dessert Platter</button>
+            <div class="category-name">🍽️ Catering & Food</div>
+            <button type="button" class="quick-add-item" data-name="🍽️ Catered Buffet">🍽️ Catered Buffet</button>
+            <button type="button" class="quick-add-item" data-name="🥗 Salad Station">🥗 Salad Station</button>
+            <button type="button" class="quick-add-item" data-name="🍖 BBQ Grill">🍖 BBQ Grill</button>
+            <button type="button" class="quick-add-item" data-name="🥤 Drinks Package">🥤 Drinks Package</button>
+            <button type="button" class="quick-add-item" data-name="🥘 Appetizers">🥘 Appetizers</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Meals</div>
-            <button type="button" class="quick-add-item" data-name="🥡 Lunch Boxes">🥡 Lunch Boxes</button>
-            <button type="button" class="quick-add-item" data-name="🥪 Sandwiches">🥪 Sandwiches</button>
-            <button type="button" class="quick-add-item" data-name="🥗 Salad Bowls">🥗 Salad Bowls</button>
+            <div class="category-name">🎊 Decorations</div>
+            <button type="button" class="quick-add-item" data-name="🎓 Graduation Banner">🎓 Graduation Banner</button>
+            <button type="button" class="quick-add-item" data-name="🎈 Balloons">🎈 Balloons</button>
+            <button type="button" class="quick-add-item" data-name="🌸 Floral Centerpieces">🌸 Floral Centerpieces</button>
+            <button type="button" class="quick-add-item" data-name="🎊 Streamers & Confetti">🎊 Streamers & Confetti</button>
+            <button type="button" class="quick-add-item" data-name="🎉 Table Centerpieces">🎉 Table Centerpieces</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Event Essentials</div>
-            <button type="button" class="quick-add-item" data-name="🎂 Celebration Cake">🎂 Celebration Cake</button>
-            <button type="button" class="quick-add-item" data-name="🎀 Ribbon Cutting Set">🎀 Ribbon Cutting Set</button>
-            <button type="button" class="quick-add-item" data-name="🌸 Floral Arrangement">🌸 Floral Arrangement</button>
+            <div class="category-name">📸 Photography</div>
+            <button type="button" class="quick-add-item" data-name="📸 Photographer">📸 Photographer</button>
+            <button type="button" class="quick-add-item" data-name="🎥 Videographer">🎥 Videographer</button>
+            <button type="button" class="quick-add-item" data-name="🖼️ Photo Booth">🖼️ Photo Booth</button>
+            <button type="button" class="quick-add-item" data-name="📷 Printed Photos">📷 Printed Photos</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎁 Graduation Gifts</div>
+            <button type="button" class="quick-add-item" data-name="🎁 Gift Bags">🎁 Gift Bags</button>
+            <button type="button" class="quick-add-item" data-name="📖 Memory Book">📖 Memory Book</button>
+            <button type="button" class="quick-add-item" data-name="💌 Gift Cards">💌 Gift Cards</button>
+            <button type="button" class="quick-add-item" data-name="🏆 Personalized Award">🏆 Personalized Award</button>
+            <button type="button" class="quick-add-item" data-name="🧳 Travel Gifts">🧳 Travel Gifts</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">💌 Invitations</div>
+            <button type="button" class="quick-add-item" data-name="💌 Printed Invitations">💌 Printed Invitations</button>
+            <button type="button" class="quick-add-item" data-name="📧 Digital Invites">📧 Digital Invites</button>
+            <button type="button" class="quick-add-item" data-name="📬 Postage">📬 Postage</button>
+            <button type="button" class="quick-add-item" data-name="🎟️ Event Programs">🎟️ Event Programs</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎀 Party Favors</div>
+            <button type="button" class="quick-add-item" data-name="🎀 Custom Favors">🎀 Custom Favors</button>
+            <button type="button" class="quick-add-item" data-name="🧧 Treat Bags">🧧 Treat Bags</button>
+            <button type="button" class="quick-add-item" data-name="🪄 Keepsake Items">🪄 Keepsake Items</button>
+            <button type="button" class="quick-add-item" data-name="📦 Personalized Gifts">📦 Personalized Gifts</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎂 Cake & Desserts</div>
+            <button type="button" class="quick-add-item" data-name="🎂 Graduation Cake">🎂 Graduation Cake</button>
+            <button type="button" class="quick-add-item" data-name="🧁 Cupcake Tower">🧁 Cupcake Tower</button>
+            <button type="button" class="quick-add-item" data-name="🍪 Cookie Platter">🍪 Cookie Platter</button>
+            <button type="button" class="quick-add-item" data-name="🍰 Dessert Table">🍰 Dessert Table</button>
+            <button type="button" class="quick-add-item" data-name="🍫 Chocolate Fountain">🍫 Chocolate Fountain</button>
           </div>
           <div class="quick-add-category">
             <div class="category-name">✏️ Others</div>
@@ -379,34 +410,64 @@
         <div class="quick-add-title">Quick Add</div>
         <div class="quick-add-grid">
           <div class="quick-add-category">
-            <div class="category-name">Beverages</div>
-            <button type="button" class="quick-add-item" data-name="🥂 Champagne">🥂 Champagne</button>
-            <button type="button" class="quick-add-item" data-name="💧 Water">💧 Water</button>
-            <button type="button" class="quick-add-item" data-name="☕ Coffee & Tea">☕ Coffee & Tea</button>
-            <button type="button" class="quick-add-item" data-name="🧃 Juice">🧃 Juice</button>
-            <button type="button" class="quick-add-item" data-name="🥤 Soft Drinks">🥤 Soft Drinks</button>
+            <div class="category-name">🏛️ Venue</div>
+            <button type="button" class="quick-add-item" data-name="🏛️ Reception Hall">🏛️ Reception Hall</button>
+            <button type="button" class="quick-add-item" data-name="🏡 Backyard Setup">🏡 Backyard Setup</button>
+            <button type="button" class="quick-add-item" data-name="🎪 Party Tent">🎪 Party Tent</button>
+            <button type="button" class="quick-add-item" data-name="🪑 Tables & Chairs Rental">🪑 Tables & Chairs Rental</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Snacks</div>
-            <button type="button" class="quick-add-item" data-name="🍿 Popcorn">🍿 Popcorn</button>
-            <button type="button" class="quick-add-item" data-name="🍟 Chips">🍟 Chips</button>
-            <button type="button" class="quick-add-item" data-name="🧁 Brownies">🧁 Brownies</button>
-            <button type="button" class="quick-add-item" data-name="🍫 Chocolate">🍫 Chocolate</button>
-            <button type="button" class="quick-add-item" data-name="🍓 Fruit Cuts">🍓 Fruit Cuts</button>
-            <button type="button" class="quick-add-item" data-name="🍨 Ice Cream">🍨 Ice Cream</button>
-            <button type="button" class="quick-add-item" data-name="🍰 Dessert Platter">🍰 Dessert Platter</button>
+            <div class="category-name">🍽️ Catering & Food</div>
+            <button type="button" class="quick-add-item" data-name="🍽️ Catered Buffet">🍽️ Catered Buffet</button>
+            <button type="button" class="quick-add-item" data-name="🥗 Salad Station">🥗 Salad Station</button>
+            <button type="button" class="quick-add-item" data-name="🍖 BBQ Grill">🍖 BBQ Grill</button>
+            <button type="button" class="quick-add-item" data-name="🥤 Drinks Package">🥤 Drinks Package</button>
+            <button type="button" class="quick-add-item" data-name="🥘 Appetizers">🥘 Appetizers</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Meals</div>
-            <button type="button" class="quick-add-item" data-name="🥡 Lunch Boxes">🥡 Lunch Boxes</button>
-            <button type="button" class="quick-add-item" data-name="🥪 Sandwiches">🥪 Sandwiches</button>
-            <button type="button" class="quick-add-item" data-name="🥗 Salad Bowls">🥗 Salad Bowls</button>
+            <div class="category-name">🎊 Decorations</div>
+            <button type="button" class="quick-add-item" data-name="🎓 Graduation Banner">🎓 Graduation Banner</button>
+            <button type="button" class="quick-add-item" data-name="🎈 Balloons">🎈 Balloons</button>
+            <button type="button" class="quick-add-item" data-name="🌸 Floral Centerpieces">🌸 Floral Centerpieces</button>
+            <button type="button" class="quick-add-item" data-name="🎊 Streamers & Confetti">🎊 Streamers & Confetti</button>
+            <button type="button" class="quick-add-item" data-name="🎉 Table Centerpieces">🎉 Table Centerpieces</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Event Essentials</div>
-            <button type="button" class="quick-add-item" data-name="🎂 Celebration Cake">🎂 Celebration Cake</button>
-            <button type="button" class="quick-add-item" data-name="🎀 Ribbon Cutting Set">🎀 Ribbon Cutting Set</button>
-            <button type="button" class="quick-add-item" data-name="🌸 Floral Arrangement">🌸 Floral Arrangement</button>
+            <div class="category-name">📸 Photography</div>
+            <button type="button" class="quick-add-item" data-name="📸 Photographer">📸 Photographer</button>
+            <button type="button" class="quick-add-item" data-name="🎥 Videographer">🎥 Videographer</button>
+            <button type="button" class="quick-add-item" data-name="🖼️ Photo Booth">🖼️ Photo Booth</button>
+            <button type="button" class="quick-add-item" data-name="📷 Printed Photos">📷 Printed Photos</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎁 Graduation Gifts</div>
+            <button type="button" class="quick-add-item" data-name="🎁 Gift Bags">🎁 Gift Bags</button>
+            <button type="button" class="quick-add-item" data-name="📖 Memory Book">📖 Memory Book</button>
+            <button type="button" class="quick-add-item" data-name="💌 Gift Cards">💌 Gift Cards</button>
+            <button type="button" class="quick-add-item" data-name="🏆 Personalized Award">🏆 Personalized Award</button>
+            <button type="button" class="quick-add-item" data-name="🧳 Travel Gifts">🧳 Travel Gifts</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">💌 Invitations</div>
+            <button type="button" class="quick-add-item" data-name="💌 Printed Invitations">💌 Printed Invitations</button>
+            <button type="button" class="quick-add-item" data-name="📧 Digital Invites">📧 Digital Invites</button>
+            <button type="button" class="quick-add-item" data-name="📬 Postage">📬 Postage</button>
+            <button type="button" class="quick-add-item" data-name="🎟️ Event Programs">🎟️ Event Programs</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎀 Party Favors</div>
+            <button type="button" class="quick-add-item" data-name="🎀 Custom Favors">🎀 Custom Favors</button>
+            <button type="button" class="quick-add-item" data-name="🧧 Treat Bags">🧧 Treat Bags</button>
+            <button type="button" class="quick-add-item" data-name="🪄 Keepsake Items">🪄 Keepsake Items</button>
+            <button type="button" class="quick-add-item" data-name="📦 Personalized Gifts">📦 Personalized Gifts</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎂 Cake & Desserts</div>
+            <button type="button" class="quick-add-item" data-name="🎂 Graduation Cake">🎂 Graduation Cake</button>
+            <button type="button" class="quick-add-item" data-name="🧁 Cupcake Tower">🧁 Cupcake Tower</button>
+            <button type="button" class="quick-add-item" data-name="🍪 Cookie Platter">🍪 Cookie Platter</button>
+            <button type="button" class="quick-add-item" data-name="🍰 Dessert Table">🍰 Dessert Table</button>
+            <button type="button" class="quick-add-item" data-name="🍫 Chocolate Fountain">🍫 Chocolate Fountain</button>
           </div>
           <div class="quick-add-category">
             <div class="category-name">✏️ Others</div>
@@ -444,34 +505,64 @@
         <div class="quick-add-title">Quick Add</div>
         <div class="quick-add-grid">
           <div class="quick-add-category">
-            <div class="category-name">Beverages</div>
-            <button type="button" class="quick-add-item" data-name="🥂 Champagne">🥂 Champagne</button>
-            <button type="button" class="quick-add-item" data-name="💧 Water">💧 Water</button>
-            <button type="button" class="quick-add-item" data-name="☕ Coffee & Tea">☕ Coffee & Tea</button>
-            <button type="button" class="quick-add-item" data-name="🧃 Juice">🧃 Juice</button>
-            <button type="button" class="quick-add-item" data-name="🥤 Soft Drinks">🥤 Soft Drinks</button>
+            <div class="category-name">🏛️ Venue</div>
+            <button type="button" class="quick-add-item" data-name="🏛️ Reception Hall">🏛️ Reception Hall</button>
+            <button type="button" class="quick-add-item" data-name="🏡 Backyard Setup">🏡 Backyard Setup</button>
+            <button type="button" class="quick-add-item" data-name="🎪 Party Tent">🎪 Party Tent</button>
+            <button type="button" class="quick-add-item" data-name="🪑 Tables & Chairs Rental">🪑 Tables & Chairs Rental</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Snacks</div>
-            <button type="button" class="quick-add-item" data-name="🍿 Popcorn">🍿 Popcorn</button>
-            <button type="button" class="quick-add-item" data-name="🍟 Chips">🍟 Chips</button>
-            <button type="button" class="quick-add-item" data-name="🧁 Brownies">🧁 Brownies</button>
-            <button type="button" class="quick-add-item" data-name="🍫 Chocolate">🍫 Chocolate</button>
-            <button type="button" class="quick-add-item" data-name="🍓 Fruit Cuts">🍓 Fruit Cuts</button>
-            <button type="button" class="quick-add-item" data-name="🍨 Ice Cream">🍨 Ice Cream</button>
-            <button type="button" class="quick-add-item" data-name="🍰 Dessert Platter">🍰 Dessert Platter</button>
+            <div class="category-name">🍽️ Catering & Food</div>
+            <button type="button" class="quick-add-item" data-name="🍽️ Catered Buffet">🍽️ Catered Buffet</button>
+            <button type="button" class="quick-add-item" data-name="🥗 Salad Station">🥗 Salad Station</button>
+            <button type="button" class="quick-add-item" data-name="🍖 BBQ Grill">🍖 BBQ Grill</button>
+            <button type="button" class="quick-add-item" data-name="🥤 Drinks Package">🥤 Drinks Package</button>
+            <button type="button" class="quick-add-item" data-name="🥘 Appetizers">🥘 Appetizers</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Meals</div>
-            <button type="button" class="quick-add-item" data-name="🥡 Lunch Boxes">🥡 Lunch Boxes</button>
-            <button type="button" class="quick-add-item" data-name="🥪 Sandwiches">🥪 Sandwiches</button>
-            <button type="button" class="quick-add-item" data-name="🥗 Salad Bowls">🥗 Salad Bowls</button>
+            <div class="category-name">🎊 Decorations</div>
+            <button type="button" class="quick-add-item" data-name="🎓 Graduation Banner">🎓 Graduation Banner</button>
+            <button type="button" class="quick-add-item" data-name="🎈 Balloons">🎈 Balloons</button>
+            <button type="button" class="quick-add-item" data-name="🌸 Floral Centerpieces">🌸 Floral Centerpieces</button>
+            <button type="button" class="quick-add-item" data-name="🎊 Streamers & Confetti">🎊 Streamers & Confetti</button>
+            <button type="button" class="quick-add-item" data-name="🎉 Table Centerpieces">🎉 Table Centerpieces</button>
           </div>
           <div class="quick-add-category">
-            <div class="category-name">Event Essentials</div>
-            <button type="button" class="quick-add-item" data-name="🎂 Celebration Cake">🎂 Celebration Cake</button>
-            <button type="button" class="quick-add-item" data-name="🎀 Ribbon Cutting Set">🎀 Ribbon Cutting Set</button>
-            <button type="button" class="quick-add-item" data-name="🌸 Floral Arrangement">🌸 Floral Arrangement</button>
+            <div class="category-name">📸 Photography</div>
+            <button type="button" class="quick-add-item" data-name="📸 Photographer">📸 Photographer</button>
+            <button type="button" class="quick-add-item" data-name="🎥 Videographer">🎥 Videographer</button>
+            <button type="button" class="quick-add-item" data-name="🖼️ Photo Booth">🖼️ Photo Booth</button>
+            <button type="button" class="quick-add-item" data-name="📷 Printed Photos">📷 Printed Photos</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎁 Graduation Gifts</div>
+            <button type="button" class="quick-add-item" data-name="🎁 Gift Bags">🎁 Gift Bags</button>
+            <button type="button" class="quick-add-item" data-name="📖 Memory Book">📖 Memory Book</button>
+            <button type="button" class="quick-add-item" data-name="💌 Gift Cards">💌 Gift Cards</button>
+            <button type="button" class="quick-add-item" data-name="🏆 Personalized Award">🏆 Personalized Award</button>
+            <button type="button" class="quick-add-item" data-name="🧳 Travel Gifts">🧳 Travel Gifts</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">💌 Invitations</div>
+            <button type="button" class="quick-add-item" data-name="💌 Printed Invitations">💌 Printed Invitations</button>
+            <button type="button" class="quick-add-item" data-name="📧 Digital Invites">📧 Digital Invites</button>
+            <button type="button" class="quick-add-item" data-name="📬 Postage">📬 Postage</button>
+            <button type="button" class="quick-add-item" data-name="🎟️ Event Programs">🎟️ Event Programs</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎀 Party Favors</div>
+            <button type="button" class="quick-add-item" data-name="🎀 Custom Favors">🎀 Custom Favors</button>
+            <button type="button" class="quick-add-item" data-name="🧧 Treat Bags">🧧 Treat Bags</button>
+            <button type="button" class="quick-add-item" data-name="🪄 Keepsake Items">🪄 Keepsake Items</button>
+            <button type="button" class="quick-add-item" data-name="📦 Personalized Gifts">📦 Personalized Gifts</button>
+          </div>
+          <div class="quick-add-category">
+            <div class="category-name">🎂 Cake & Desserts</div>
+            <button type="button" class="quick-add-item" data-name="🎂 Graduation Cake">🎂 Graduation Cake</button>
+            <button type="button" class="quick-add-item" data-name="🧁 Cupcake Tower">🧁 Cupcake Tower</button>
+            <button type="button" class="quick-add-item" data-name="🍪 Cookie Platter">🍪 Cookie Platter</button>
+            <button type="button" class="quick-add-item" data-name="🍰 Dessert Table">🍰 Dessert Table</button>
+            <button type="button" class="quick-add-item" data-name="🍫 Chocolate Fountain">🍫 Chocolate Fountain</button>
           </div>
           <div class="quick-add-category">
             <div class="category-name">✏️ Others</div>
@@ -704,7 +795,7 @@
 
     function sanitizeForPdf(text) {
       // jsPDF's standard fonts only support Latin text, so strip emoji/symbols
-      // (e.g. quick-add labels like "🥂 Champagne") to avoid garbled glyphs.
+      // (e.g. quick-add labels like "🎂 Graduation Cake") to avoid garbled glyphs.
       return text.replace(/[^\x00-\x7F]/g, '').replace(/\s+/g, ' ').trim();
     }
 
@@ -723,8 +814,8 @@
 
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(20);
-      doc.setTextColor(31, 60, 123);
-      doc.text('Event Budget Planner', pageWidth / 2, y, { align: 'center' });
+      doc.setTextColor(26, 48, 104);
+      doc.text('Graduation Party Planner', pageWidth / 2, y, { align: 'center' });
 
       y += 18;
       doc.setFont('helvetica', 'normal');
@@ -747,7 +838,7 @@
 
         doc.setFont('helvetica', 'bold');
         doc.setFontSize(13);
-        doc.setTextColor(31, 60, 123);
+        doc.setTextColor(26, 48, 104);
         doc.text(`Day ${dayNumber}`, margin, y);
         y += 8;
 
@@ -764,8 +855,8 @@
           ]],
           theme: 'grid',
           styles: { fontSize: 10, cellPadding: 6, lineColor: [225, 229, 235] },
-          headStyles: { fillColor: [47, 109, 240], textColor: [255, 255, 255], fontStyle: 'bold' },
-          footStyles: { fillColor: [239, 244, 255], textColor: [31, 64, 113], fontStyle: 'bold' },
+          headStyles: { fillColor: [26, 48, 104], textColor: [255, 255, 255], fontStyle: 'bold' },
+          footStyles: { fillColor: [253, 246, 228], textColor: [26, 48, 104], fontStyle: 'bold' },
           columnStyles: {
             1: { cellWidth: 50, halign: 'right' },
             2: { cellWidth: 80, halign: 'right' },
@@ -781,17 +872,17 @@
         y = 50;
       }
 
-      doc.setFillColor(238, 245, 255);
+      doc.setFillColor(253, 246, 228);
       doc.roundedRect(margin, y, pageWidth - margin * 2, 36, 8, 8, 'F');
       doc.setFont('helvetica', 'normal');
       doc.setFontSize(12);
-      doc.setTextColor(31, 60, 123);
+      doc.setTextColor(26, 48, 104);
       doc.text('Grand total across all days', margin + 14, y + 23);
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(14);
       doc.text(document.getElementById('grandTotal').textContent, pageWidth - margin - 14, y + 23, { align: 'right' });
 
-      doc.save('event-budget-plan.pdf');
+      doc.save('graduation-party-budget.pdf');
     }
 
     downloadPdfButton.addEventListener('click', downloadBudgetPdf);
